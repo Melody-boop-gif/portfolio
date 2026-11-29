@@ -52,7 +52,14 @@ window.SITE = {
     title: "Turning complex data into reliable pipelines and actionable insights.",
     // word(s) in the title to highlight (must match exactly)
     highlight: "reliable pipelines",
-    intro: "I'm Melody, a data engineer and analyst based in Taipei. I work with SQL Server, Python and ETL workflows, and prepare the datasets behind Tableau and Power BI reporting — with a background in international trade and e-commerce operations that keeps the business question in view.",
+    intro: "
+I am a data engineer with hands-on experience in SQL Server, Python, data automation, and business intelligence, supported by a background in international trade and business operations.
+
+My professional experience includes developing and maintaining stored procedures, automating data extraction, troubleshooting scheduled workflows, and validating data across multiple databases to support business reporting and customer analytics.
+
+With a combination of technical skills and business knowledge, I focus on improving data reliability, streamlining workflows, and transforming data into meaningful business insights.
+
+I am continuously expanding my knowledge of data engineering, data pipelines, and modern data technologies.",
     pillars: [
       { icon: "db",    title: "SQL Server",          text: "T-SQL · Stored procedures" },
       { icon: "code",  title: "Python",              text: "pandas · Automation" },
