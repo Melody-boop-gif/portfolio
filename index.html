@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Melody Tsai — Data Engineer &amp; Data Analyst</title>
+  <meta name="description" content="Portfolio of Melody Tsai, Data Engineer and Data Analyst in Taipei — SQL Server, Python, ETL, data automation, Tableau and Power BI.">
+  <meta name="theme-color" content="#F6F8FB">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Melody Tsai — Data Engineer & Data Analyst">
+  <meta property="og:description" content="SQL Server · Python · ETL · Data Automation · Tableau · Power BI">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand__logo" aria-hidden="true"></span>
+        <span id="brand">Melody Tsai</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 語言">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="zh" aria-pressed="false">繁中</button>
+        </div>
+        <a class="btn btn--dark btn--sm nav__cta" id="navResume" href="#contact" data-i18n="nav.resume">Résumé</a>
+        <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+          <span class="sr-only" data-i18n="nav.menu">Menu</span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top"><div class="hero__bg" aria-hidden="true"></div><div class="container" id="hero"></div></section>
+    <section class="section" id="about" aria-labelledby="about-title"><div class="container" id="aboutContent"></div></section>
+    <section class="section section--dark" id="workflow" aria-labelledby="workflow-title"><div class="container" id="workflowContent"></div></section>
+    <section class="section" id="projects" aria-labelledby="projects-title"><div class="container" id="projectsContent"></div></section>
+    <section class="section section--tight" id="building" aria-labelledby="building-title"><div class="container" id="buildingContent"></div></section>
+    <section class="section section--tint" id="experience" aria-labelledby="experience-title"><div class="container" id="experienceContent"></div></section>
+    <section class="section" id="skills" aria-labelledby="skills-title"><div class="container" id="skillsContent"></div></section>
+    <section class="section section--tight" id="credentials" aria-labelledby="credentials-title"><div class="container" id="credentialsContent"></div></section>
+    <section class="section section--tight" id="contact" aria-labelledby="contact-title"><div class="container" id="contactContent"></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer__inner" id="footerContent"></div></footer>
+
+  <!-- Project details modal -->
+  <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal__panel">
+      <button class="modal__close" type="button" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </dialog>
+
+  <!-- Screenshot viewer -->
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot">
+    <button class="lightbox__btn lightbox__close" type="button" data-lb="close">&times;</button>
+    <button class="lightbox__btn lightbox__prev" type="button" data-lb="prev">&#8249;</button>
+    <figure class="lightbox__figure"><img id="lightboxImg" alt=""><figcaption id="lightboxCap"></figcaption></figure>
+    <button class="lightbox__btn lightbox__next" type="button" data-lb="next">&#8250;</button>
+  </dialog>
+
+  <button class="draft-badge" id="draftBadge" type="button" hidden></button>
+  <noscript><p class="noscript">Please enable JavaScript to view this portfolio.</p></noscript>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
