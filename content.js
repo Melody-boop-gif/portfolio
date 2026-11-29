@@ -49,17 +49,11 @@ window.SITE = {
   /* ---------------------------------------------------------------- */
   hero: {
     status: "Open to Data Engineer, Data Analyst & BI roles · Taipei / New Taipei / Remote",
-    title: "Turning complex data into reliable pipelines and actionable insights.",
-    // word(s) in the title to highlight (must match exactly)
-    highlight: "reliable pipelines",
-    intro: "
-I am a data engineer with hands-on experience in SQL Server, Python, data automation, and business intelligence, supported by a background in international trade and business operations.
+    title: "Hi, I'm Melody.",
+    highlight: "Melody",
+    intro: `I'm a data engineer with hands-on experience in SQL Server, Python, data automation and business intelligence, backed by a background in international trade and business operations.
 
-My professional experience includes developing and maintaining stored procedures, automating data extraction, troubleshooting scheduled workflows, and validating data across multiple databases to support business reporting and customer analytics.
-
-With a combination of technical skills and business knowledge, I focus on improving data reliability, streamlining workflows, and transforming data into meaningful business insights.
-
-I am continuously expanding my knowledge of data engineering, data pipelines, and modern data technologies.",
+     I develop and maintain stored procedures, automate data extraction, troubleshoot scheduled workflows and validate data across multiple databases to support business reporting and customer analytics.`,
     pillars: [
       { icon: "db",    title: "SQL Server",          text: "T-SQL · Stored procedures" },
       { icon: "code",  title: "Python",              text: "pandas · Automation" },
