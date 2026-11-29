@@ -53,7 +53,7 @@ window.SITE = {
     highlight: "Melody",
     intro: `I'm a data engineer with hands-on experience in SQL Server, Python, data automation and business intelligence, backed by a background in international trade and business operations.
 
-     I develop and maintain stored procedures, automate data extraction, troubleshoot scheduled workflows and validate data across multiple databases to support business reporting and customer analytics.`,
+I develop and maintain stored procedures, automate data extraction, troubleshoot scheduled workflows and validate data across multiple databases to support business reporting and customer analytics.`,
     pillars: [
       { icon: "db",    title: "SQL Server",          text: "T-SQL · Stored procedures" },
       { icon: "code",  title: "Python",              text: "pandas · Automation" },
