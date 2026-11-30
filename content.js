@@ -67,7 +67,7 @@ window.SITE = {
   about: {
     quote: "I focus on data workflows that are reliable, automated and easy to trust.",
     paragraphs: [
-      "As a Junior Data Engineer in fashion e-commerce, I develop SQL Server stored procedures, automate Tableau data extraction with Python, and prepare reliable datasets for customer analytics and business reporting.",
+      "As a Junior Data Engineer in e-commerce, I develop SQL Server stored procedures, automate Tableau data extraction with Python, and prepare reliable datasets for customer analytics and business reporting.",
       "Much of my work is making data trustworthy: reconciling numbers across databases, tracing why a report doesn't match its source, and fixing the logic upstream.",
       "Before moving into data, I worked in international trade operations, which gave me a practical sense of how the business uses its numbers.",
     ],
