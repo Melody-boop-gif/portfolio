@@ -1,21 +1,4 @@
-/* =====================================================================
-   content.js — ALL personal information and project details live here.
-   You normally only need to edit this file (plus add images / PDF).
 
-   HOW VALUES WORK
-   • Text values are plain strings:  "Your text"
-   • D("English") = a DRAFT value that still needs your
-     confirmation. While `showDraftMarkers: true`, drafts get an amber
-     dashed outline and are counted in the badge at the bottom-left.
-     Once a value is correct, change D("…") to "…".
-   • Links / files left as "" (empty) are hidden on the public site.
-     While draft markers are on, they appear as highlighted placeholders.
-
-   BEFORE PUBLISHING
-   1. Replace or remove every D(...)            (search this file for "D(")
-   2. Fill in email / linkedin / github / resume
-   3. Set showDraftMarkers to false
-   ===================================================================== */
 
 const D = (text) => ({ en: text, todo: true });
 
