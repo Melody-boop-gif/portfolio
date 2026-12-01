@@ -1,21 +1,3 @@
-/* =====================================================================
-   content.js — ALL personal information and project details live here.
-   You normally only need to edit this file (plus add images / PDF).
-
-   HOW VALUES WORK
-   • Text values are plain strings:  "Your text"
-   • D("English") = a DRAFT value that still needs your
-     confirmation. While `showDraftMarkers: true`, drafts get an amber
-     dashed outline and are counted in the badge at the bottom-left.
-     Once a value is correct, change D("…") to "…".
-   • Links / files left as "" (empty) are hidden on the public site.
-     While draft markers are on, they appear as highlighted placeholders.
-
-   BEFORE PUBLISHING
-   1. Replace or remove every D(...)            (search this file for "D(")
-   2. Fill in email / linkedin / github / resume
-   3. Set showDraftMarkers to false
-   ===================================================================== */
 
 const D = (text) => ({ en: text, todo: true });
 
@@ -67,7 +49,7 @@ window.SITE = {
   about: {
     quote: "I focus on data workflows that are reliable, automated and easy to trust.",
     paragraphs: [
-      "In my most recent role as a Junior Data Engineer in fashion e-commerce, I developed SQL Server stored procedures, automated Tableau data extraction with Python, and prepared reliable datasets for customer analytics and business reporting.",
+      "In my most recent role as a Junior Data Engineer in e-commerce, I developed SQL Server stored procedures, automated Tableau data extraction with Python, and prepared reliable datasets for customer analytics and business reporting.",
       "Much of my work is making data trustworthy: reconciling numbers across databases, tracing why a report doesn't match its source, and fixing the logic upstream.",
       "Before moving into data, I worked in international trade operations, which gave me a practical sense of how the business uses its numbers.",
     ],
